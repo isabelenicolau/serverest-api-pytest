@@ -1,0 +1,13 @@
+# Ambiente virtual
+venv/
+
+# Cache do Python e Pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Relatórios gerados localmente
+report.html
+
+# Variáveis de ambiente
+.env
